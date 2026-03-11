@@ -5,7 +5,7 @@ from .views import (UserProfileViewSet, CategoryViewSet, SubCategoryViewSet, Cou
                     VariantsViewSet, ReviewViewSet, CartViewSet, CartItemViewSet, CertificateViewSet,
                     FavoriteViewSet, FavouriteItemViewSet,)
 
-router = routers.DefaultRouter()
+router = routers.SimpleRouter()
 
 router.register(r'users_profile', UserProfileViewSet, basename='user-profile')
 router.register(r'category', CategoryViewSet, basename='category')

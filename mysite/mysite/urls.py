@@ -15,7 +15,6 @@ schema_view = get_schema_view(
         title="Course Site - AI25",
         default_version='v1',),
     public=True,
-    permission_classes=(permissions.AllowAny,),
 )
 
 
